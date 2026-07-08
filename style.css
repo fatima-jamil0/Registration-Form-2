@@ -1,0 +1,162 @@
+body{
+   background-color: #3b5b8a;
+   overflow-x: hidden; 
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.container{
+    background-color: #c2dcf3;
+    color: #3b5b8a;
+    border-radius: 90px;
+    width: 600px;
+        text-align: justify;
+    border: 9px solid #304f7d;
+    height:680px ;
+    padding: 2px;
+    margin-top: -12px;
+}
+.heading{
+    font-size: 46px;
+    margin-top: 3px;
+    margin-left: 90px;
+}
+#name{
+    width:50%;
+    padding:9px;
+    border:none;
+    border-radius:10px;
+    font-size:14px;
+    margin-bottom:2px;
+}
+#fname{
+     width:50%;
+    padding:9px;
+    border:none;
+    border-radius:10px;
+    font-size:14px;
+    margin-bottom:2px;
+}
+#age{
+     width:50%;
+    padding:9px;
+    border:none;
+    border-radius:10px;
+    font-size:14px;
+    margin-bottom:2px;
+}
+#email{
+     width:50%;
+    padding:9px;
+    border:none;
+    border-radius:10px;
+    font-size:14px;
+    margin-bottom:2px;
+}
+#phonenum{
+     width:50%;
+    padding:9px;
+    border:none;
+    border-radius:10px;
+    font-size:14px;
+    margin-bottom:2px;
+}
+#edu{
+     width:50%;
+    padding:9px;
+    border:none;
+    border-radius:10px;
+    font-size:14px;
+    margin-bottom:2px;
+}
+#skills{
+     width:50%;
+    padding:9px;
+    border:none;
+    border-radius:10px;
+    font-size:14px;
+    margin-bottom:2px;
+}
+#address{
+     width:50%;
+    padding:9px;
+    border:none;
+    border-radius:10px;
+    font-size:14px;
+    margin-bottom:2px;
+}
+label{
+    font-size: 20px;
+    text-decoration: underline;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+margin-left: 90px;
+}
+.btn{
+    background-color: #3b5b8a;
+    color: white;
+   position: relative;
+   top: 10px;
+   top: -5px;
+   left: 250px;
+   padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 12px;
+    transition: 0.5s all;
+}
+.btn:hover{
+    background-color: #c2dcf3;
+    color: black;
+    
+}
+.btn2{
+   background-color: #3b5b8a;
+    color: white;
+    position: relative;
+bottom: 84px;
+left: 103px;
+   padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 12px;
+    transition: 0.5s all;
+}
+.btn2:hover{
+    background-color: #c2dcf3;
+    color: black;
+    
+}
+.btn1{
+    background-color: #3b5b8a;
+    color: white;
+    position: relative;
+bottom: 84px;
+left: 213px;
+   padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 12px;
+    transition: 0.5s all;
+}
+.btn1:hover{
+    background-color: #c2dcf3;
+    color: black;
+    
+}
+.no-data{
+position: relative;
+bottom: 58px;
+left: 665px;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 17px;
+}
+.div{
+   background-color: #c2dcf3;
+    color: #3b5b8a;
+    border-radius: 90px;
+    width: 400px;
+    border: 9px solid #304f7d;
+    height:410px ;
+    font-size: 30px;
+    position: relative;
+    left: 500px;
+    text-align: justify;
+    padding: 32px;
+}
